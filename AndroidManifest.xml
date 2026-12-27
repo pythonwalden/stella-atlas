@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="1" android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="31"/>
+    <application android:label="星海手札" android:icon="@drawable/luna" android:allowBackup="false">
+        <receiver android:name=".Stella$Moon" android:exported="false" android:label="今夜月相">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/moon"/>
+        </receiver>
+        <receiver android:name=".Stella$Chart" android:exported="false" android:label="星座手札">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/chart"/>
+        </receiver>
+        <receiver android:name=".Stella$Atlas" android:exported="false" android:label="漫游星海">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/atlas"/>
+        </receiver>
+    </application>
+</manifest>

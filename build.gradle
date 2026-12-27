@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android {
+    namespace 'cn.huangzhenyang.stella'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'cn.huangzhenyang.stella.demo'
+        minSdk 24
+        targetSdk 31
+        versionCode 1
+        versionName '1.0'
+    }
+    sourceSets.main {
+        manifest.srcFile 'AndroidManifest.xml'
+        java.srcDirs = ['src']
+        res.srcDirs = ['res']
+    }
+}

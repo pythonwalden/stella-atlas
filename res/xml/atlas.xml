@@ -1,0 +1,2 @@
+<?xml version="1.0" ?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android" android:minWidth="880dp" android:minHeight="480dp" android:minResizeWidth="150dp" android:minResizeHeight="120dp" android:targetCellWidth="6" android:targetCellHeight="4" android:resizeMode="horizontal|vertical" android:updatePeriodMillis="0" android:initialLayout="@layout/atlas" android:previewImage="@drawable/milky" android:widgetCategory="home_screen"/>
